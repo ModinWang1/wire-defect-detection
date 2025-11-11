@@ -4,10 +4,33 @@ An automated computer vision system for detecting and classifying defects in wir
 
 ## 📋 Project Description
 
-This system analyzes images of wires/cables to:
-- Measure wire diameter at multiple points along its length
-- Detect manufacturing defects (pin holes, cuts, and scratches)
-- Classify defects and generate annotated output images
+### What is this?
+
+This is a software program that acts like an automated quality inspector for wires and cables. Just like how a human inspector would carefully examine a wire for problems, this program uses computer vision to automatically find defects in photographs of wires. This is not a trained model and uses nothing but the functions provided by OpenCV which allows it to be fast and run on minimal hardware. 
+
+### What does it do?
+
+When you give this program a photo of a wire or cable, it:
+
+1. **Measures the wire** - Automatically calculates how thick the wire is at different points (in pixels)
+2. **Finds defects** - Scans the entire wire for three types of manufacturing problems:
+   - **Pin holes**: Small dark dots where material is missing
+   - **Cuts**: Larger dark areas indicating damage or gaps
+   - **Scratches**: Bright lines showing surface damage
+3. **Creates visual reports** - Generates new images with:
+   - Red circles drawn around each defect found
+   - Labels showing what type of defect each one is
+   - Measurements showing wire thickness
+
+### Why is this useful?
+
+In manufacturing, checking every wire by eye is:
+- Time consuming and expensive
+- Prone to human error (inspectors might miss small defects)
+- Difficult to maintain consistency
+
+This automated system can inspect wires consistently, quickly, and document everything it finds, helping manufacturers maintain quality control. Currently works best with blue wires (see sample images provided)
+
 
 ## 🔧 Prerequisites
 
